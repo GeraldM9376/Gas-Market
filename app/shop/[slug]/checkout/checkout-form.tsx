@@ -118,8 +118,6 @@ export default function CheckoutForm({ businessSlug, products }: Props) {
       <input type="hidden" name="businessSlug" value={businessSlug} />
       <input type="hidden" name="items" value={JSON.stringify(selectedItems)} />
       <input type="hidden" name="paymentMethod" value={paymentMethod} />
-      <input type="hidden" name="customerLatitude" value={latitude} />
-      <input type="hidden" name="customerLongitude" value={longitude} />
 
       <section className="space-y-3">
         <h2 className="text-lg font-semibold text-slate-900">Your order</h2>
